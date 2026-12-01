@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Xinyue &amp; Junjie · Wedding Invitation</title>
+<style>
+@font-face{font-family:cg;src:url(fonts/cg.woff2) format("woff2")}
+@font-face{font-family:cgi;src:url(fonts/cgi.woff2) format("woff2")}
+@font-face{font-family:ci;src:url(fonts/ci.woff2) format("woff2")}
+@font-face{font-family:cp;src:url(fonts/cp.woff2) format("woff2")}
+@font-face{font-family:ns;src:url(fonts/ns.woff2) format("woff2")}
+@font-face{font-family:nsr;src:url(fonts/nsr.woff2) format("woff2")}
+@font-face{font-family:kr;src:url(fonts/kr.woff2) format("woff2")}
+:root{--paper:#F4F0E8;--ink:#2B2623;--gray:#766D62;--soft:#6F665C;--line:#D6CDBF;--wine:#7A2F2C;
+  --w:min(100vw,480px);--u:calc(var(--w)/1080);--c:min(calc(var(--w)/390),calc(100vh/844))}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#E9E3D8;color:var(--ink);-webkit-text-size-adjust:100%;-webkit-font-smoothing:antialiased}
+main{width:var(--w);margin:0 auto;background:var(--paper)}
+/* ---- 正文：从上往下排，字号 = max(最小字号, 设计稿比例) ---- */
+.scr{padding:72px 0 56px;text-align:center}
+.scr+.scr{padding-top:56px}
+.rv{transition:opacity .7s ease,transform .7s ease}
+.js .rv{opacity:0;transform:translateY(12px)}.js .rv.in{opacity:1;transform:none}
+.lbl{font:max(11px,calc(24*var(--u)))/1.3 cp,monospace;letter-spacing:.22em;padding-left:.22em;color:var(--soft)}
+.wine{color:var(--wine)}.gap{margin-top:48px}.gap2{margin-top:40px}
+.en{font:300 calc(132*var(--u))/1.15 cg,serif;letter-spacing:-.01em;margin:14px auto 12px;max-width:92%}
+.date{font:max(11px,calc(26*var(--u)))/1.3 cp,monospace;letter-spacing:.16em;white-space:pre}
+.cover{display:block;width:72.2%;aspect-ratio:3/4;margin:30px auto 26px}
+.kr{font:300 max(12px,calc(30*var(--u)))/1.4 kr,serif;letter-spacing:.08em;color:var(--gray)}
+.zh{font:max(22px,calc(44*var(--u)))/1.4 nsr,serif;letter-spacing:.1em;white-space:pre;margin:8px 0 10px}
+.sub{font:300 max(14px,calc(28*var(--u)))/1.6 ns,serif;letter-spacing:.14em;color:var(--soft);white-space:pre}
+.inv{font:300 max(16px,calc(34*var(--u)))/1.875 ns,serif;letter-spacing:.05em;margin:16px auto 0;max-width:20em;text-wrap:balance}
+.par{display:grid;grid-template-columns:auto auto auto;justify-content:center;column-gap:14px;row-gap:8px;margin:32px auto 0;font:300 max(14px,calc(28*var(--u)))/1.6 ns,serif;color:var(--soft)}
+.par span{text-align:left}.par .r{text-align:right}
+.couple{display:block;width:30%;aspect-ratio:240/241;margin:40px auto 0}
+.month{font:300 max(34px,calc(96*var(--u)))/1.2 cgi,serif;margin-top:48px}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);width:78%;margin:22px auto 0;row-gap:4px}
+.cal span{position:relative;height:38px;display:grid;place-items:center;font:max(16px,calc(30*var(--u)))/1 ci,serif}
+.cal .wk{font:max(11px,calc(24*var(--u)))/1 cp,monospace;color:var(--soft);height:28px}
+.cal .sun{color:var(--wine)}
+.cal svg{position:absolute;left:50%;top:50%;width:32px;height:30px;transform:translate(-50%,-50%)}
+.cal .day b{position:relative;color:var(--paper);font-weight:400}
+.cal b{font-weight:400}
+.s2 .sub{margin-top:26px}
+.title{font:300 max(18px,calc(34*var(--u)))/1.5 ns,serif;letter-spacing:.12em;margin-top:14px}
+figure{margin:0}
+figcaption{font:max(11px,calc(22*var(--u)))/1.3 cp,monospace;letter-spacing:.06em;color:var(--soft);text-align:left;margin-top:8px;white-space:pre}
+figcaption.r{text-align:right}
+.ph{display:block;width:100%;aspect-ratio:3/4}
+.pair{display:flex;gap:3.7%;width:83.3%;margin:36px auto 0}
+.pair figure{flex:1}.pair .low{margin-top:11%}
+.wide{width:83.3%;margin:28px auto 0}.wide .ph{aspect-ratio:3/2}
+.info{width:80%;margin:4px auto 0}
+.row{display:flex;align-items:baseline;gap:16px;padding:14px 0 12px;border-bottom:1px solid var(--line);text-align:left}
+.fl{flex:0 0 54px;font:max(11px,calc(22*var(--u)))/1.3 cp,monospace;letter-spacing:.1em;color:var(--soft)}
+.fv{font:300 max(15px,calc(30*var(--u)))/1.5 ns,serif;letter-spacing:.03em;white-space:pre-wrap;-webkit-user-select:text;user-select:text}
+.tl{width:80%;margin:8px auto 0}
+.step{display:flex;align-items:center;gap:12px;padding:10px 0;text-align:left}
+.step .ic{flex:0 0 46px;width:46px;min-width:46px;height:38px}
+.tt{flex:0 0 46px;width:46px;text-align:left;font:max(18px,calc(34*var(--u)))/1.5 ci,serif}
+.dress{font:300 max(16px,calc(30*var(--u)))/1.5 ns,serif;letter-spacing:.05em;margin-top:16px}
+.sw{display:flex;justify-content:center;gap:12px;margin-top:16px}
+.sw i{width:28px;height:28px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(43,38,35,.18)}
+.sub2{font:300 max(14px,calc(28*var(--u)))/1.6 ns,serif;letter-spacing:.08em;color:var(--soft)}
+.guests{display:block;width:87%;aspect-ratio:940/357;margin:0 auto 44px}
+.end{font:300 max(16px,calc(36*var(--u)))/1.875 ns,serif;letter-spacing:.05em;margin:16px auto 0;max-width:20em;text-wrap:balance}
+.s5 .kr{margin-top:36px}
+.s5{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+.s5 .end+.end{margin-top:24px}
+.sign{font:300 max(26px,calc(64*var(--u)))/1.2 cgi,serif;margin:30px 0 8px}
+/* ---- 开场：压暗的婚纱照场景 + 唱片播放器（Figma「开场 · 唱片播放器」） ---- */
+#cover{position:fixed;top:0;bottom:0;left:50%;width:var(--w);transform:translateX(-50%);z-index:10;color:#fff;text-align:center;overflow:hidden;background:#161412;transition:opacity 1s ease;display:flex;flex-direction:column;justify-content:space-between;padding:max(calc(92*var(--c)),8vh) 0 max(calc(54*var(--c)),5vh)}
+#cover.open{opacity:0;pointer-events:none}
+#cover .bg{position:absolute;inset:0;background:url(img/bg.jpg) center top/auto max(121%,calc(1020*var(--c))) no-repeat;animation:drift 20s ease-in-out infinite alternate}
+#cover .dim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,10,9,.74) 0%,rgba(13,10,9,.42) 36%,rgba(13,10,9,.45) 60%,rgba(13,10,9,.72) 82%,rgba(13,10,9,.88) 100%)}
+@keyframes drift{to{transform:scale(1.06)}}
+.ctop,.player,.cbot{position:relative}
+.ctop .l{font:calc(11*var(--c))/1.2 cp,monospace;letter-spacing:.34em;opacity:.8}
+.ctop .n{font:300 calc(44*var(--c))/1.2 cg,serif;margin:calc(8*var(--c)) 0 calc(10*var(--c))}
+.ctop .d{font:calc(12*var(--c))/1.2 cp,monospace;letter-spacing:.3em;opacity:.9;white-space:pre}
+.player{padding-top:calc(30*var(--c))}
+.deck .disc{z-index:1}
+.deck{position:relative;width:calc(216*var(--c));height:calc(216*var(--c));margin:0 auto}
+.disc{position:absolute;inset:0;border-radius:50%;background:#141211;box-shadow:0 calc(18*var(--c)) calc(44*var(--c)) rgba(0,0,0,.5);animation:spin 16s linear infinite}
+.disc::before{content:"";position:absolute;inset:0;border-radius:50%;background:repeating-radial-gradient(circle,transparent 0 calc(6.5*var(--c)),rgba(255,255,255,.06) calc(6.5*var(--c)) calc(7.5*var(--c)))}
+.disc::after{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(transparent 0 10%,rgba(255,255,255,.14) 14%,transparent 20% 55%,rgba(255,255,255,.09) 62%,transparent 70%)}
+.disc img{position:absolute;left:50%;top:50%;width:calc(118*var(--c));height:calc(118*var(--c));transform:translate(-50%,-50%);border-radius:50%;object-fit:cover;box-shadow:0 0 0 calc(3*var(--c)) rgba(244,240,232,.9);z-index:1}
+.arm{position:absolute;left:calc(149*var(--c));top:calc(-26*var(--c));width:calc(96*var(--c));height:calc(150*var(--c));transform-origin:81% 11%;transition:transform .8s ease;z-index:2}
+#cover.playing .arm{transform:rotate(6deg)}
+.deck{cursor:pointer;-webkit-tap-highlight-color:transparent}
+.halo{position:absolute;inset:calc(-10*var(--c));border-radius:50%;border:1px solid rgba(255,255,255,.35);animation:halo 2.8s ease-out infinite}
+.halo.h2{animation-delay:1.4s}
+@keyframes halo{0%{transform:scale(.94);opacity:0}25%{opacity:.9}100%{transform:scale(1.18);opacity:0}}
+.tap{display:flex;align-items:center;justify-content:center;gap:calc(12*var(--c));margin-top:calc(44*var(--c));font:300 calc(12*var(--c))/1.4 ns,serif;letter-spacing:.26em;opacity:.88;background:none;border:0;color:#fff;width:100%;cursor:pointer}
+.tap::before,.tap::after{content:"";width:calc(28*var(--c));height:1px;background:rgba(255,255,255,.5)}
+@media (min-aspect-ratio:9/17){#cover .bg{background-size:auto 165%}}
+.cbot .z{font:300 calc(17*var(--c))/1.4 ns,serif;letter-spacing:.22em;white-space:pre}
+.cbot .s{font:300 calc(12*var(--c))/1.4 ns,serif;letter-spacing:.2em;opacity:.75;margin-top:calc(14*var(--c))}
+/* ---- 音乐按钮（Figma「音乐图标」：音符不转，播放时外圈虚线慢转，暂停加斜线） ---- */
+#music{position:fixed;z-index:5;top:max(14px,env(safe-area-inset-top));right:max(14px,calc(50% - var(--w)/2 + 14px));width:40px;height:40px;border-radius:50%;border:0;background:rgba(43,38,35,.62);display:grid;place-items:center;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+#music svg{width:21px;height:21px}
+#music::before{content:"";position:absolute;inset:-4px;border-radius:50%;border:1.2px dashed rgba(43,38,35,.4);opacity:0;animation:spin 8s linear infinite}
+#music.on::before{opacity:1}
+#music:not(.on)::after{content:"";position:absolute;width:26px;height:1.8px;border-radius:2px;background:#fff;transform:rotate(-45deg)}
+@keyframes spin{to{transform:rotate(360deg)}}
+</style>
+</head>
+<body>
+<section id="cover">
+  <div class="bg"></div><div class="dim"></div>
+  <div class="ctop"><p class="l">THE WEDDING OF</p><p class="n">Xinyue &amp; Junjie</p><p class="d">2028.01.08  SAT</p></div>
+  <div class="player">
+    <div class="deck" id="deck" role="button" aria-label="播放音乐，打开请柬"><i class="halo"></i><i class="halo h2"></i><div class="disc"><img src="img/avatar.jpg" alt=""></div>
+      <svg class="arm" viewBox="0 0 96 150"><circle cx="78" cy="16" r="12" fill="#E9E3D8"/><circle cx="78" cy="16" r="4.5" fill="#2B2623"/><path d="M78 16 L70 96 L52 126" stroke="#E9E3D8" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M55 121 L45 138" stroke="#E9E3D8" stroke-width="11" stroke-linecap="round"/></svg></div>
+    <button class="tap" id="open">轻触唱片 · 打开请柬</button>
+  </div>
+  <div class="cbot"><p class="z">张心悦  &amp;  李俊杰</p><p class="s">诚邀你来见证我们的婚礼</p></div>
+</section>
+<button id="music" aria-label="音乐开关"><svg viewBox="0 0 512 512"><path fill="#fff" d="M421.84 37.37a25.86 25.86 0 00-22.6-4.46L199.92 86.49A32.3 32.3 0 00176 118v226c0 6.74-4.36 12.56-11.11 14.83l-.12.05-52 18C92.88 383.53 80 402 80 423.91a55.54 55.54 0 0023.23 45.63A54.78 54.78 0 00135.34 480a55.82 55.82 0 0017.75-2.93l.38-.13 21.84-7.94A47.840 47.840 0 00208 423.91v-212c0-7.29 4.77-13.21 12.16-15.07l.21-.06L395 150.14a4 4 0 015 3.86v141.93c0 6.75-4.25 12.38-11.11 14.68l-.25.09-50.89 18.11A49.09 49.09 0 00304 375.92a55.67 55.67 0 0023.23 45.8 54.63 54.63 0 0049.88 7.35l.36-.12 21.84-7.95A47.83 47.83 0 00432 375.920V58a25.74 25.74 0 00-10.16-20.63z"/></svg></button>
+<main><section class="scr s1"><p class="lbl rv">THE WEDDING OF</p><h1 class="en rv">Xinyue &amp; Junjie</h1><p class="date rv">2028.01.08   SAT</p>
+<img class="cover rv" src="img/cover.jpg" alt="" loading="lazy" style="object-fit:cover"><p class="kr rv">우리 결혼합니다</p><p class="zh rv">张心悦  &amp;  李俊杰</p><p class="sub rv">诚邀你来见证我们的婚礼</p></section><section class="scr s2"><p class="lbl wine rv">INVITATION</p><p class="inv rv">在海拔四千四百米的湖边，<br>风大到头纱差点飞走，<br>是他一直替我拉着。<br><br>往后的风，也想和他一起吹。<br>想请你来，听我们说一句“我愿意”。</p>
+<div class="par rv"><span class="r">张国强 · 刘美华</span><span>之女</span><span>张心悦</span><span class="r">李志明 · 陈秀琴</span><span>之子</span><span>李俊杰</span></div>
+<img class="couple rv" src="img/couple.png" alt="" loading="lazy" style="object-fit:contain">
+<p class="month rv">January</p><p class="lbl rv">2028</p><div class="cal rv"><span class="wk sun">S</span><span class="wk">M</span><span class="wk">T</span><span class="wk">W</span><span class="wk">T</span><span class="wk">F</span><span class="wk">S</span><span></span><span></span><span></span><span></span><span></span><span></span><span class=""><b>1</b></span><span class="sun "><b>2</b></span><span class=""><b>3</b></span><span class=""><b>4</b></span><span class=""><b>5</b></span><span class=""><b>6</b></span><span class=""><b>7</b></span><span class="day"><svg viewBox="0 0 24 22"><path d="M12 21s-9-5.6-9-12.1C3 5.2 5.6 3 8.4 3c1.6 0 2.9.8 3.6 2 .7-1.2 2-2 3.6-2C18.4 3 21 5.2 21 8.9 21 15.4 12 21 12 21z" fill="#7A2F2C"/></svg><b>8</b></span><span class="sun "><b>9</b></span><span class=""><b>10</b></span><span class=""><b>11</b></span><span class=""><b>12</b></span><span class=""><b>13</b></span><span class=""><b>14</b></span><span class=""><b>15</b></span><span class="sun "><b>16</b></span><span class=""><b>17</b></span><span class=""><b>18</b></span><span class=""><b>19</b></span><span class=""><b>20</b></span><span class=""><b>21</b></span><span class=""><b>22</b></span><span class="sun "><b>23</b></span><span class=""><b>24</b></span><span class=""><b>25</b></span><span class=""><b>26</b></span><span class=""><b>27</b></span><span class=""><b>28</b></span><span class=""><b>29</b></span><span class="sun "><b>30</b></span><span class=""><b>31</b></span></div><p class="sub rv">星期六  傍晚六点</p></section><section class="scr s3"><p class="lbl wine rv">OUR MOMENTS</p><p class="title rv">离天空近一点的地方</p>
+<div class="pair rv"><figure><img class="ph" src="img/left.jpg" alt="" loading="lazy" style="object-fit:cover"><figcaption>no.01   Yamdrok</figcaption></figure><figure class="low"><img class="ph" src="img/right.jpg" alt="" loading="lazy" style="object-fit:cover"><figcaption class="r">no.02   Tibet</figcaption></figure></div>
+<figure class="wide rv"><img class="ph" src="img/wide.jpg" alt="" loading="lazy" style="object-fit:cover"><figcaption>no.03   Lakeside</figcaption></figure></section><section class="scr s4"><p class="lbl wine rv">WEDDING DAY</p><div class="info rv"><div class="row"><span class="fl">DATE</span><span class="fv">2028年1月8日  星期六  18:00</span></div><div class="row"><span class="fl">PLACE</span><span class="fv">吉隆坡 · 云湖酒店  天空宴会厅</span></div><div class="row"><span class="fl">ADDR</span><span class="fv">云湖路 28 号</span></div></div>
+<p class="lbl wine rv gap">TIMELINE</p><div class="tl rv"><div class="step"><img class="ic" src="img/icon1.png" alt="" loading="lazy" style="object-fit:contain"><span class="tt">17:00</span><span class="fv">来得早的人，先合影</span></div><div class="step"><img class="ic" src="img/icon2.png" alt="" loading="lazy" style="object-fit:contain"><span class="tt">18:00</span><span class="fv">交换戒指，请别眨眼</span></div><div class="step"><img class="ic" src="img/icon3.png" alt="" loading="lazy" style="object-fit:contain"><span class="tt">19:00</span><span class="fv">开饭，今晚管饱</span></div><div class="step"><img class="ic" src="img/icon4.png" alt="" loading="lazy" style="object-fit:contain"><span class="tt">20:30</span><span class="fv">切蛋糕，然后跳舞</span></div></div>
+<p class="lbl wine rv gap">DRESS CODE</p><p class="dress rv">湖水蓝或雪白，都好看</p><div class="sw rv"><i style="background:#7FB3C8"></i><i style="background:#FFFDF7"></i><i style="background:#E3C27A"></i><i style="background:#3E4A5C"></i><i style="background:#D9E4EA"></i></div>
+<p class="sub2 rv gap2">请在 12 月 8 日前告诉我们你来不来<br>WhatsApp 回复心悦或俊杰就好</p></section><section class="scr s5"><img class="guests rv" src="img/guests.png" alt="" loading="lazy" style="object-fit:contain"><p class="lbl wine rv">THANK YOU</p><p class="end rv">谢谢你，一路陪我们走到这里。<br>这一次，<br>想请你来，一起把风景看完。</p>
+<p class="end rv">那天见。</p><p class="kr rv">와 주셔서 감사합니다</p><p class="sign rv">Xinyue &amp; Junjie</p><p class="lbl rv">2028.01.08</p></section></main>
+<audio id="bgm" src="music.mp3" loop preload="auto"></audio>
+<script>
+const $ = id => document.getElementById(id), bgm = $('bgm'), btn = $('music'), cover = $('cover');
+const play = () => bgm.play().then(() => btn.classList.add('on')).catch(() => {});
+$('deck').onclick = $('open').onclick = () => { cover.classList.add('playing'); play(); setTimeout(() => cover.classList.add('open'), 650); };
+btn.onclick = () => bgm.paused ? play() : (bgm.pause(), btn.classList.remove('on'));
+// 截图用：网址带 #opened 直接显示请柬（不做淡入）
+if (location.hash === '#opened') { cover.style.display = 'none'; btn.classList.add('on'); }
+else if ('IntersectionObserver' in window) {
+  document.documentElement.classList.add('js');
+  const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+}
+</script>
+</body>
+</html>
